@@ -1,0 +1,5 @@
+customer_email,service_id,staff_id,location_id,date,time,status,customer_note,recurrence_type,recurrence_interval,ends_on,occurrence_count
+jane.doe@example.com,1,1,,2026-08-04,10:00,pending,First visit — replace IDs from Services/Staff lists,,,,
+john.smith@example.com,1,1,,2026-08-05,14:30,confirmed,,,,,
+maria.garcia@example.com,1,1,,2026-08-06,09:15,pending,Please call on arrival,weekly,1,,6
+john.smith@example.com,1,1,,2026-08-07,11:00,confirmed,Fortnightly check-up,biweekly,1,2026-12-18,
